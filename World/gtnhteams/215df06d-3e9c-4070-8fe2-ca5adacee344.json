@@ -16,7 +16,7 @@
           "wallet": {
             "currency": [
               {
-                "amount": 11677,
+                "amount": 12762,
                 "currency": "adventure"
               },
               {
@@ -24,7 +24,7 @@
                 "currency": "bees"
               },
               {
-                "amount": 4935,
+                "amount": 6735,
                 "currency": "chemist"
               },
               {
@@ -32,7 +32,7 @@
                 "currency": "cook"
               },
               {
-                "amount": 13470,
+                "amount": 13720,
                 "currency": "darkWizard"
               },
               {
@@ -48,19 +48,19 @@
                 "currency": "forestry"
               },
               {
-                "amount": 1023,
+                "amount": 1543,
                 "currency": "smith"
               },
               {
-                "amount": 1500,
+                "amount": 2000,
                 "currency": "space"
               },
               {
-                "amount": 10297,
+                "amount": 10547,
                 "currency": "survivor"
               },
               {
-                "amount": 14449,
+                "amount": 20019,
                 "currency": "technician"
               }
             ]
