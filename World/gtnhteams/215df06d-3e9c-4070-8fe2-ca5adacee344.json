@@ -105,6 +105,13 @@
         },
         {
           "cooldownTradeCount": 1,
+          "lastTrade": "1796653192678L",
+          "notificationQueued": "0B",
+          "tradeCount": 46,
+          "uuid": "c7201dd6-f8bf-42c8-9941-bc611cbe6858"
+        },
+        {
+          "cooldownTradeCount": 1,
           "lastTrade": "1791903294807L",
           "notificationQueued": "0B",
           "tradeCount": 2,
