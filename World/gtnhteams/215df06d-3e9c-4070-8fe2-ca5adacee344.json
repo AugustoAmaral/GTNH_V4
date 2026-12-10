@@ -36,7 +36,7 @@
                 "currency": "darkWizard"
               },
               {
-                "amount": 924,
+                "amount": 919,
                 "currency": "farmer"
               },
               {
@@ -186,6 +186,13 @@
           "notificationQueued": "0B",
           "tradeCount": 7,
           "uuid": "69b8c2d0-993d-41ff-8143-d7486309b909"
+        },
+        {
+          "cooldownTradeCount": 1,
+          "lastTrade": "1796912914222L",
+          "notificationQueued": "0B",
+          "tradeCount": 1,
+          "uuid": "4548bac9-6eff-430e-8bb8-c3d47f5a3367"
         },
         {
           "cooldownTradeCount": 1,
