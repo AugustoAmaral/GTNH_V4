@@ -12,6 +12,9 @@
     "VM": {
       "players": [
         {
+          "notificationQueue": [
+            "3c8b32ce-74b9-469d-81d1-36b4e45876fb"
+          ],
           "uuid": "d539d898-5648-4a3c-b9d9-e0b63400f72a",
           "wallet": {
             "currency": [
@@ -44,7 +47,7 @@
                 "currency": "flower"
               },
               {
-                "amount": 77,
+                "amount": 67,
                 "currency": "forestry"
               },
               {
@@ -207,6 +210,13 @@
           "notificationQueued": "0B",
           "tradeCount": 21,
           "uuid": "5f7d66c3-d29e-4b37-8bcd-04f3f687fb08"
+        },
+        {
+          "cooldownTradeCount": 1,
+          "lastTrade": "1797108574782L",
+          "notificationQueued": "1B",
+          "tradeCount": 2,
+          "uuid": "3c8b32ce-74b9-469d-81d1-36b4e45876fb"
         },
         {
           "cooldownTradeCount": 1,
