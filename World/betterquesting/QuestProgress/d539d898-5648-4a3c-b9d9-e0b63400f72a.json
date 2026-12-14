@@ -950,8 +950,8 @@
 			"questIDLow:4": -5201462720540834507,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796679514442,
+					"claimed:1": 1,
+					"timestamp:4": 1797273758687,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -2216,8 +2216,8 @@
 			"questIDLow:4": 2021,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796656480887,
+					"claimed:1": 1,
+					"timestamp:4": 1797274049831,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -3503,8 +3503,8 @@
 			"questIDLow:4": -8583153493522094705,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797166909284,
+					"claimed:1": 1,
+					"timestamp:4": 1797273755929,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -5516,8 +5516,8 @@
 			"questIDLow:4": 261,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796600750669,
+					"claimed:1": 1,
+					"timestamp:4": 1797274052164,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -8102,8 +8102,8 @@
 			"questIDLow:4": 2547,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796944215394,
+					"claimed:1": 1,
+					"timestamp:4": 1797273909303,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -20464,8 +20464,8 @@
 			"questIDLow:4": -6585475866071969942,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796683642486,
+					"claimed:1": 1,
+					"timestamp:4": 1797273753160,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -22346,8 +22346,8 @@
 			"questIDLow:4": 117,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797193115082,
+					"claimed:1": 1,
+					"timestamp:4": 1797273343102,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -23625,8 +23625,8 @@
 			"questIDLow:4": 1383,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796998104127,
+					"claimed:1": 1,
+					"timestamp:4": 1797274032055,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -23754,13 +23754,28 @@
 				},
 				"3:10": {
 					"index:3": 3,
-					"completeUsers:9": {},
+					"completeUsers:9": {
+						"0:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
+					},
 					"taskID:8": "bq_standard:retrieval",
-					"userProgress:9": {}
+					"userProgress:9": {
+						"0:10": {
+							"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a",
+							"data:11": [
+								1
+							]
+						}
+					}
 				}
 			},
 			"questIDLow:4": 2347,
-			"completed:9": {},
+			"completed:9": {
+				"0:10": {
+					"claimed:1": 0,
+					"timestamp:4": 1797274312305,
+					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
+				}
+			},
 			"questIDHigh:4": 0
 		},
 		"1085:10": {
@@ -24693,8 +24708,8 @@
 			"questIDLow:4": 475,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796647252943,
+					"claimed:1": 1,
+					"timestamp:4": 1797273700155,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -25405,8 +25420,8 @@
 			"questIDLow:4": 1703,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796914425098,
+					"claimed:1": 1,
+					"timestamp:4": 1797273353198,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -25916,7 +25931,16 @@
 					"index:3": 3,
 					"completeUsers:9": {},
 					"taskID:8": "bq_standard:retrieval",
-					"userProgress:9": {}
+					"userProgress:9": {
+						"0:10": {
+							"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a",
+							"data:11": [
+								0,
+								0,
+								0
+							]
+						}
+					}
 				}
 			},
 			"questIDLow:4": 1741,
@@ -27221,8 +27245,8 @@
 			"questIDLow:4": 2515,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796676983283,
+					"claimed:1": 1,
+					"timestamp:4": 1797273909303,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -29017,8 +29041,8 @@
 			"questIDLow:4": 1890,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796601242683,
+					"claimed:1": 1,
+					"timestamp:4": 1797273360849,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -31997,8 +32021,8 @@
 			"questIDLow:4": 2020,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796656213886,
+					"claimed:1": 1,
+					"timestamp:4": 1797274043683,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -32533,8 +32557,8 @@
 			"questIDLow:4": 2530,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796942461475,
+					"claimed:1": 1,
+					"timestamp:4": 1797273909303,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -33909,8 +33933,8 @@
 			"questIDLow:4": 3097,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796930403435,
+					"claimed:1": 1,
+					"timestamp:4": 1797273847753,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -35342,8 +35366,8 @@
 			"questIDLow:4": 259,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797111878458,
+					"claimed:1": 1,
+					"timestamp:4": 1797273984106,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -35965,8 +35989,8 @@
 			"questIDLow:4": 297,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797095016648,
+					"claimed:1": 1,
+					"timestamp:4": 1797274035238,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -36964,8 +36988,8 @@
 			"questIDLow:4": 1298,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796683132460,
+					"claimed:1": 1,
+					"timestamp:4": 1797273921755,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -43438,8 +43462,8 @@
 			"questIDLow:4": -8244171501543540704,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796683177453,
+					"claimed:1": 1,
+					"timestamp:4": 1797273915756,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -47388,8 +47412,8 @@
 			"questIDLow:4": 365,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796945409397,
+					"claimed:1": 1,
+					"timestamp:4": 1797273909303,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -50644,8 +50668,8 @@
 			"questIDLow:4": -7225943873443082236,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797168750870,
+					"claimed:1": 1,
+					"timestamp:4": 1797273382596,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -50928,8 +50952,8 @@
 			"questIDLow:4": 1989,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796656261941,
+					"claimed:1": 1,
+					"timestamp:4": 1797273873951,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -51984,8 +52008,8 @@
 			"questIDLow:4": 2517,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796676668820,
+					"claimed:1": 1,
+					"timestamp:4": 1797273909303,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -56698,8 +56722,8 @@
 			"questIDLow:4": 2514,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796941558415,
+					"claimed:1": 1,
+					"timestamp:4": 1797273909303,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -56752,8 +56776,8 @@
 			"questIDLow:4": 2022,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796656216897,
+					"claimed:1": 1,
+					"timestamp:4": 1797274046617,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -57822,13 +57846,28 @@
 			"tasks:9": {
 				"0:10": {
 					"index:3": 0,
-					"completeUsers:9": {},
+					"completeUsers:9": {
+						"0:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
+					},
 					"taskID:8": "bq_standard:retrieval",
-					"userProgress:9": {}
+					"userProgress:9": {
+						"0:10": {
+							"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a",
+							"data:11": [
+								1
+							]
+						}
+					}
 				}
 			},
 			"questIDLow:4": -6167478518452759927,
-			"completed:9": {},
+			"completed:9": {
+				"0:10": {
+					"claimed:1": 1,
+					"timestamp:4": 1797274013157,
+					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
+				}
+			},
 			"questIDHigh:4": 9108392492578785489
 		},
 		"2628:10": {
@@ -59011,13 +59050,21 @@
 		"2686:10": {
 			"tasks:9": {
 				"0:10": {
-					"completeUsers:9": {},
+					"completeUsers:9": {
+						"0:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
+					},
 					"index:3": 0,
 					"taskID:8": "bq_standard:checkbox"
 				}
 			},
 			"questIDLow:4": 3117,
-			"completed:9": {},
+			"completed:9": {
+				"0:10": {
+					"claimed:1": 1,
+					"timestamp:4": 1797273853737,
+					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
+				}
+			},
 			"questIDHigh:4": 0
 		},
 		"2687:10": {
@@ -61871,8 +61918,8 @@
 			"questIDLow:4": 1565,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797133173831,
+					"claimed:1": 1,
+					"timestamp:4": 1797273979982,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -62491,8 +62538,8 @@
 			"questIDLow:4": -6671981679462427921,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796650705837,
+					"claimed:1": 1,
+					"timestamp:4": 1797273830585,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -63059,8 +63106,8 @@
 			"questIDLow:4": -6442987415315414167,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797200622439,
+					"claimed:1": 1,
+					"timestamp:4": 1797273975146,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -63465,8 +63512,8 @@
 			"questIDLow:4": 1413,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796601125620,
+					"claimed:1": 1,
+					"timestamp:4": 1797273348956,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -64817,8 +64864,8 @@
 			"questIDLow:4": 258,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797118457995,
+					"claimed:1": 1,
+					"timestamp:4": 1797273986710,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -71890,8 +71937,8 @@
 			"questIDLow:4": -8541989652632873807,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797133182844,
+					"claimed:1": 1,
+					"timestamp:4": 1797273396151,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -72804,7 +72851,7 @@
 							"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a",
 							"data:11": [
 								0,
-								0,
+								20,
 								5
 							]
 						}
@@ -78433,9 +78480,18 @@
 			"tasks:9": {
 				"0:10": {
 					"index:3": 0,
-					"completeUsers:9": {},
+					"completeUsers:9": {
+						"0:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
+					},
 					"taskID:8": "bq_standard:retrieval",
-					"userProgress:9": {}
+					"userProgress:9": {
+						"0:10": {
+							"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a",
+							"data:11": [
+								1
+							]
+						}
+					}
 				},
 				"1:10": {
 					"completeUsers:9": {},
@@ -78488,8 +78544,8 @@
 			"questIDLow:4": -6874605612464082782,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797168258876,
+					"claimed:1": 1,
+					"timestamp:4": 1797273376794,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -78498,13 +78554,21 @@
 		"3558:10": {
 			"tasks:9": {
 				"0:10": {
-					"completeUsers:9": {},
+					"completeUsers:9": {
+						"0:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
+					},
 					"index:3": 0,
 					"taskID:8": "bq_standard:checkbox"
 				}
 			},
 			"questIDLow:4": -6208773058821867190,
-			"completed:9": {},
+			"completed:9": {
+				"0:10": {
+					"claimed:1": 0,
+					"timestamp:4": 1797273772261,
+					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
+				}
+			},
 			"questIDHigh:4": 4924712871570456639
 		},
 		"3559:10": {
@@ -81437,8 +81501,8 @@
 			"questIDLow:4": 304,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1796605643731,
+					"claimed:1": 1,
+					"timestamp:4": 1797274040780,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
@@ -82193,8 +82257,8 @@
 			"questIDLow:4": -8043747193160963068,
 			"completed:9": {
 				"0:10": {
-					"claimed:1": 0,
-					"timestamp:4": 1797169038886,
+					"claimed:1": 1,
+					"timestamp:4": 1797273379943,
 					"uuid:8": "d539d898-5648-4a3c-b9d9-e0b63400f72a"
 				}
 			},
