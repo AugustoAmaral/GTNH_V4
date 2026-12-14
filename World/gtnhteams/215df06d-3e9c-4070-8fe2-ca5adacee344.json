@@ -36,7 +36,7 @@
                 "currency": "darkWizard"
               },
               {
-                "amount": 959,
+                "amount": 1159,
                 "currency": "farmer"
               },
               {
@@ -60,11 +60,11 @@
                 "currency": "survivor"
               },
               {
-                "amount": 50703,
+                "amount": 51003,
                 "currency": "technician"
               },
               {
-                "amount": 4250,
+                "amount": 4350,
                 "currency": "witch"
               }
             ]
